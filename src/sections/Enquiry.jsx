@@ -65,7 +65,7 @@ export function Enquiry() {
                         </a>
                         <div className="contact top">
                             {contactIco("M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z", <circle cx="12" cy="10" r="3" />)}
-                            <span className="contact-t">Maninagar, Greenland Circle, Kuvadva Road,<br />Rajkot, Gujarat, India 360005</span>
+                            <span className="contact-t">Shivshakti Auto Maninagar, Greenland, Kuvadva Road,<br />Rajkot, Gujarat, India 360003</span>
                         </div>
                         <div className="contact top">
                             {contactIco("M12 6v6l4 2", <circle cx="12" cy="12" r="10" />)}

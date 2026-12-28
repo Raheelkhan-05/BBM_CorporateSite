@@ -23,10 +23,10 @@ const jsonLd = [
         telephone: "+91 84870 47774",
         address: {
             "@type": "PostalAddress",
-            streetAddress: "Maninagar, Greenland Circle, Kuvadva Road",
+            streetAddress: "Shivshakti Auto Maninagar, Greenland, Kuvadva Road",
             addressLocality: "Rajkot",
             addressRegion: "Gujarat",
-            postalCode: "360005",
+            postalCode: "360003",
             addressCountry: "IN",
         },
         contactPoint: {
